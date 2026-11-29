@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conceitos de agentes | kodaros</title>
+<meta name="description" content="As peças que compõem um agente de software: loop de execução, ferramentas, memória, estado, planejamento, handoff e autonomia supervisionada.">
+<meta name="theme-color" content="#15161A">
+<link rel="icon" href="../logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header" id="topo">
+  <div class="wrap header__inner">
+    <a class="brand" href="../index.html"><img src="../logo.png" alt="Kodaros Logo" width="30" height="30"><span class="brand__word">kodaros</span></a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a class="nav__link" href="../newsletter/index.html">Newsletter</a>
+      <a class="nav__link" href="../skills/index.html">Skills</a>
+      <a class="nav__link" href="index.html">Agentes</a>
+      <a class="nav__link" href="../servicos/index.html">Serviços</a>
+      <a class="nav__link" href="../sobre/index.html">Sobre</a>
+    </nav>
+    <a class="btn btn--cta" href="../contato/index.html">Falar com a kodaros</a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu"><span class="menu-toggle__bar"></span><span class="menu-toggle__bar"></span><span class="menu-toggle__bar"></span></button>
+  </div>
+  <nav class="mobile" id="mobile-menu" aria-label="Menu mobile" hidden>
+    <a class="mobile__link" href="../newsletter/index.html">Newsletter</a>
+    <a class="mobile__link" href="../skills/index.html">Skills</a>
+    <a class="mobile__link" href="index.html">Agentes</a>
+    <a class="mobile__link" href="../servicos/index.html">Serviços</a>
+    <a class="mobile__link" href="../sobre/index.html">Sobre</a>
+    <a class="mobile__link" href="../contato/index.html">Contato</a>
+  </nav>
+</header>
+<main id="conteudo" class="page">
+  <section class="page-hero" data-reveal>
+    <p class="page-hero__label">CONCEITOS</p>
+    <h1 class="page-hero__title">As peças de um agente</h1>
+    <p class="page-hero__lead">Um agente é composto por poucas ideias que se repetem em bibliotecas diferentes. Esta página separa cada uma delas para que você consiga reconhecer o papel de cada peça antes de escolher implementação.</p>
+  </section>
+  <nav class="breadcrumb" aria-label="Trilha de navegação" data-reveal><a href="index.html">Agentes</a><span aria-hidden="true">/</span><span>Conceitos</span></nav>
+
+  <section class="section">
+    <h2 class="section__title">Antes das definições</h2>
+    <div class="prose" data-reveal>
+      <p>Trate um agente como um processo, não como uma persona. O modelo de linguagem participa do processo, mas não é o processo inteiro. O que faz um agente ser agente é a existência de um loop que alterna entre decidir, agir no mundo e observar o resultado. Se não há loop, há apenas uma resposta gerada de uma vez.</p>
+      <p>As dez noções abaixo aparecem em quase todo projeto, mesmo quando o código usa outro vocabulário. Reconhecer essas noções ajuda a perguntar a coisa certa em uma reunião de escopo e a encontrar a causa de um comportamento estranho em produção.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section__title">As dez noções</h2>
+    <div class="grid grid--2">
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Agente</h3>
+        <p class="panel__text">Programa que persegue um objetivo dentro de limites definidos. Ele interpreta uma instrução, escolhe a próxima ação entre as que tem disponíveis e usa observações do ambiente para decidir se continua ou para.</p>
+        <p class="panel__meta">Unidade básica</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Loop de execução</h3>
+        <p class="panel__text">O ciclo que sustenta o agente: receber contexto, gerar uma ação, executar a ação, coletar o resultado e repetir. O loop precisa de uma condição de parada, senão o processo continua consumindo recursos sem entregar nada.</p>
+        <p class="panel__meta">Mecânica central</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Ferramentas</h3>
+        <p class="panel__text">Funções que o agente pode chamar para consultar dados ou provocar efeito fora do modelo. Cada ferramenta tem nome, descrição, parâmetros e um retorno que volta para o contexto. O modelo escolhe quando fazer essa chamada.</p>
+        <p class="panel__meta">Ação</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Memória</h3>
+        <p class="panel__text">Informação mantida entre passos ou entre execuções. Pode ser o histórico recente da conversa, um resumo do que já foi feito ou um registro persistente de fatos. A escolha do que guardar é uma decisão de desenho.</p>
+        <p class="panel__meta">Continuidade</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Estado</h3>
+        <p class="panel__text">O valor atual das variáveis que descrevem a tarefa em andamento. Estado é o que permite retomar um trabalho interrompido, pois ele registra onde o agente estava e o que já foi confirmado.</p>
+        <p class="panel__meta">Retomada</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Planejamento</h3>
+        <p class="panel__text">Decomposição de um objetivo em etapas antes ou durante a execução. Alguns agentes escrevem um plano explícito, outros apenas escolhem a próxima ação. Planejar não garante acerto, mas torna o caminho inspecionável.</p>
+        <p class="panel__meta">Organização</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Handoff</h3>
+        <p class="panel__text">Transferência de uma tarefa entre agentes ou entre agente e pessoa. Um bom handoff carrega contexto suficiente para que o receptor continue sem refazer o trabalho e sem perder decisões já tomadas.</p>
+        <p class="panel__meta">Transferência</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Autonomia supervisionada</h3>
+        <p class="panel__text">Modelo de operação em que o agente avança sozinho dentro de limites, mas certas ações exigem confirmação. A autonomia é graduada: ler pode ser livre, escrever pode depender de revisão e publicar pode exigir aprovação.</p>
+        <p class="panel__meta">Operação</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Persistência</h3>
+        <p class="panel__text">Capacidade de sobreviver a uma interrupção do processo. Exige estado salvo, identificador de execução e uma forma de retomar sem duplicar efeitos já produzidos.</p>
+        <p class="panel__meta">Durabilidade</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Multiagente</h3>
+        <p class="panel__text">Arranjo com mais de um agente, cada um com papel, ferramentas e limites próprios. A vantagem aparece quando há etapas com contextos diferentes. O custo aparece na coordenação, que precisa de protocolo e de responsabilidade clara.</p>
+        <p class="panel__meta">Coordenação</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section__title">Como as peças se ligam</h2>
+    <div class="prose" data-reveal>
+      <p>O loop de execução é o centro. Ferramentas são as mãos, memória e estado são o que ele lembra, planejamento é a ordem que ele propõe, handoff é a saída para outro executor. Autonomia supervisionada define até onde ele pode ir sem pedir permissão. Persistência garante que ele não comece do zero após uma falha. Multiagente multiplica esse arranjo e exige regras de passagem mais explícitas.</p>
+      <p>Quando um agente falha, a pergunta útil não é qual modelo usar. É qual peça deixou de funcionar: o loop não parou, a ferramenta devolveu um formato inesperado, o estado não foi salvo ou o handoff perdeu contexto. Essa forma de investigar transforma comportamento estranho em defeito localizável.</p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+<div class="wrap footer__grid">
+  <div class="footer-brand">
+    <a class="footer-word" href="../index.html">kodaros</a>
+    <p class="footer-statement">Agentes que fazem trabalho real. Construímos, publicamos e operamos.</p>
+    <a class="btn btn--primary" href="../contato/index.html">Falar com a kodaros</a>
+    <div class="footer-social">
+      <a class="social" href="#" aria-label="Instagram, link oficial a confirmar"><img src="../assets/svg/instagram.svg" alt=""></a>
+      <a class="social" href="#" aria-label="Facebook, link oficial a confirmar"><img src="../assets/svg/facebook.svg" alt=""></a>
+    </div>
+    <p class="footer-note">Links oficiais de redes sociais a confirmar.</p>
+  </div>
+  <nav class="footer-col" aria-label="Navegação do produto"><h2>Produto</h2><a href="../index.html">Landing</a><a href="../skills/index.html">Skills</a><a href="../newsletter/index.html">Newsletter</a><a href="index.html">Agentes</a></nav>
+  <nav class="footer-col" aria-label="Aprendizado"><h2>Aprendizado</h2><a href="conceitos.html">Conceitos</a><a href="termos.html">Termos</a><a href="aplicacoes.html">Aplicações</a><a href="ferramentas.html">Ferramentas</a><a href="guardrails.html">Guardrails</a><a href="avaliacao.html">Avaliação</a></nav>
+  <nav class="footer-col" aria-label="Empresa"><h2>Empresa</h2><a href="../servicos/index.html">Serviços</a><a href="../sobre/index.html">Sobre</a><a href="../contato/index.html">Contato</a></nav>
+  <nav class="footer-col" aria-label="Recursos"><h2>Recursos</h2><a href="../skills/README.md">Catálogo de skills</a><a href="../index.html#newsletter-resumo">Sinal Semanal</a></nav>
+</div>
+<div class="wrap footer-bottom"><p>© 2026 kodaros. Todos os direitos reservados.</p><p class="status"><span class="status-dot"></span> Operando agentes em produção</p><p>Feito pela kodaros</p></div>
+</footer>
+<script src="../script.js" defer></script>
+</body>
+</html>

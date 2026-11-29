@@ -1,157 +1,153 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>kodaros | agentes que fazem trabalho real</title>
-  <meta name="description" content="A kodaros constrói, publica e opera agentes que fazem trabalho real. Infraestrutura de agentes de IA para empresas e criadores. Menos promessas, mais execução.">
-  <meta name="theme-color" content="#1E2126">
-  <link rel="icon" href="assets/img/favicon-192.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kodaros | agentes que fazem trabalho real</title>
+<meta name="description" content="A kodaros constrói, publica e opera agentes de IA. Skills operacionais, ensino, serviços e newsletter técnica para empresas e criadores.">
+<meta name="theme-color" content="#15161A">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-  <header class="site-header" id="topo">
-    <div class="wrap header__inner">
-      <a class="brand" href="#topo" aria-label="kodaros, início">
-        <span class="brand__mark" aria-hidden="true">k</span>
-        <!-- Temporário: remover onerror ao trocar logo.png pelo logo real na migração -->
-        <img src="logo.png" alt="Kodaros Logo" width="36" height="36" onerror="this.parentElement.classList.add('brand--fallback');this.remove()">
-        <span class="brand__word">kodaros</span>
-      </a>
-      <nav class="nav" aria-label="Navegação principal">
-        <a class="nav__link" href="#newsletter"><span class="material-symbols-outlined">mail</span>Newsletter</a>
-        <a class="nav__link" href="#skills"><span class="material-symbols-outlined">terminal</span>Skills</a>
-        <a class="nav__link" href="#servicos"><span class="material-symbols-outlined">settings_suggest</span>Serviços</a>
-      </nav>
-      <a class="btn btn--cta" href="#newsletter">Assinar Newsletter</a>
-      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
-        <span class="menu-toggle__bar"></span>
-        <span class="menu-toggle__bar"></span>
-        <span class="menu-toggle__bar"></span>
-      </button>
-    </div>
-    <nav class="mobile" id="mobile-menu" aria-label="Menu mobile" hidden>
-      <a class="mobile__link" href="#newsletter"><span class="material-symbols-outlined">mail</span>Newsletter</a>
-      <a class="mobile__link" href="#skills"><span class="material-symbols-outlined">terminal</span>Skills</a>
-      <a class="mobile__link" href="#servicos"><span class="material-symbols-outlined">settings_suggest</span>Serviços</a>
-      <a class="btn btn--primary mobile__cta" href="#newsletter">Assinar Newsletter</a>
+<header class="site-header" id="topo">
+  <div class="wrap header__inner">
+    <a class="brand" href="index.html" aria-label="kodaros, início">
+      <img src="logo.png" alt="Kodaros Logo" width="30" height="30">
+      <span class="brand__word">kodaros</span>
+    </a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a class="nav__link" href="newsletter/index.html">Newsletter</a>
+      <a class="nav__link" href="skills/index.html">Skills</a>
+      <a class="nav__link" href="agentes/index.html">Agentes</a>
+      <a class="nav__link" href="servicos/index.html">Serviços</a>
+      <a class="nav__link" href="sobre/index.html">Sobre</a>
     </nav>
-  </header>
+    <a class="btn btn--cta" href="contato/index.html">Falar com a kodaros</a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span class="menu-toggle__bar"></span>
+      <span class="menu-toggle__bar"></span>
+      <span class="menu-toggle__bar"></span>
+    </button>
+  </div>
+  <nav class="mobile" id="mobile-menu" aria-label="Menu mobile" hidden>
+    <a class="mobile__link" href="newsletter/index.html">Newsletter</a>
+    <a class="mobile__link" href="skills/index.html">Skills</a>
+    <a class="mobile__link" href="agentes/index.html">Agentes</a>
+    <a class="mobile__link" href="servicos/index.html">Serviços</a>
+    <a class="mobile__link" href="sobre/index.html">Sobre</a>
+    <a class="mobile__link" href="contato/index.html">Contato</a>
+  </nav>
+</header>
 
-  <main id="conteudo">
-    <section class="hero" id="inicio">
-      <div class="wrap hero__inner">
-        <h1 class="hero__headline">&gt; a kodaros constrói, publica e opera agentes que fazem trabalho real.</h1>
-        <p class="hero__sub">Infraestrutura de agentes de IA para empresas e criadores. Menos promessas, mais execução.</p>
-        <div class="hero__actions">
-          <a class="btn btn--primary" href="#skills">Ver Skills</a>
-          <a class="btn btn--secondary" href="#newsletter">Ler a Newsletter <span class="material-symbols-outlined">arrow_forward</span></a>
-        </div>
+<main id="conteudo">
+  <section class="hero" id="inicio">
+    <div class="wrap hero__inner" data-reveal>
+      <h1 class="hero__headline">&gt; a kodaros constrói, publica e opera agentes que fazem trabalho real.</h1>
+      <p class="hero__sub">Infraestrutura de agentes de IA para empresas e criadores. Menos promessas, mais execução.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="skills/index.html">Ver Skills</a>
+        <a class="btn btn--secondary" href="newsletter/index.html">Ler a Newsletter</a>
       </div>
-    </section>
-
-    <section class="newsletter section--light" id="newsletter">
-      <div class="wrap newsletter__inner">
-        <h2 class="newsletter__title">O Sinal Semanal</h2>
-        <p class="newsletter__text">Uma curadoria técnica sobre o ecossistema de agentes de IA, operada pelo nosso bot Hermes e revisada por humanos.</p>
-        <form class="signup" action="mailto:kodaros01@gmail.com?subject=Assinar%20O%20Sinal%20Semanal" method="post" enctype="text/plain">
-          <label class="sr-only" for="signup-email">Seu e-mail</label>
-          <input class="signup__input" id="signup-email" name="body" type="email" placeholder="voce@empresa.com" autocomplete="email" required>
-          <button class="btn btn--primary signup__button" type="submit"><span class="material-symbols-outlined">send</span> Assinar</button>
-        </form>
-        <p class="signup__note">Assinatura enviada por e-mail enquanto a plataforma da newsletter não entra no ar.</p>
-        <article class="edition">
-          <span class="edition__label">Prévia da próxima edição</span>
-          <p class="edition__title">Edição #042: O fim dos prompts mágicos e a era da operação de sistemas.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="skills" id="skills">
-      <div class="wrap skills__inner">
-        <h2 class="skills__title">Skills Operacionais</h2>
-        <div class="skills-grid">
-          <article class="skill-card">
-            <span class="material-symbols-outlined skill-card__icon">search</span>
-            <h3 class="skill-card__title">Koda-Prospect</h3>
-            <p class="skill-card__desc">Qualificação autônoma de leads B2B e enriquecimento de dados em tempo real.</p>
-            <span class="skill-card__tag">Prospecção</span>
-          </article>
-          <article class="skill-card">
-            <span class="material-symbols-outlined skill-card__icon">sync</span>
-            <h3 class="skill-card__title">Hermes-Sync</h3>
-            <p class="skill-card__desc">Gateway de comunicação multi-plataforma. Conecta agentes a WhatsApp, Telegram e Slack.</p>
-            <span class="skill-card__tag">Comunicação</span>
-          </article>
-          <article class="skill-card">
-            <span class="material-symbols-outlined skill-card__icon">code</span>
-            <h3 class="skill-card__title">Deep-Refactor</h3>
-            <p class="skill-card__desc">Auditoria de código e refatoração profunda para pipelines complexos.</p>
-            <span class="skill-card__tag">Engenharia</span>
-          </article>
-          <article class="skill-card">
-            <span class="material-symbols-outlined skill-card__icon">edit_document</span>
-            <h3 class="skill-card__title">Koda-Scribe</h3>
-            <p class="skill-card__desc">Geração de conteúdo técnico, newsletters e posts para LinkedIn com tom de voz consistente.</p>
-            <span class="skill-card__tag">Conteúdo</span>
-          </article>
-          <article class="skill-card">
-            <span class="material-symbols-outlined skill-card__icon">security</span>
-            <h3 class="skill-card__title">RAG-Guard</h3>
-            <p class="skill-card__desc">Agente de suporte com validação em 4 camadas para setores regulados.</p>
-            <span class="skill-card__tag">Segurança</span>
-          </article>
-          <article class="skill-card">
-            <span class="material-symbols-outlined skill-card__icon">payments</span>
-            <h3 class="skill-card__title">Pix-Collect</h3>
-            <p class="skill-card__desc">Agente de conciliação financeira e geração de links de pagamento (em breve).</p>
-            <span class="skill-card__tag">Finanças</span>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="services section--light" id="servicos">
-      <div class="wrap services__inner">
-        <h2 class="services__title">Serviços</h2>
-        <div class="services-grid">
-          <article class="service">
-            <h3 class="service__name">Agent Readiness Audit</h3>
-            <p class="service__desc">Diagnóstico de processos para implementação de agentes.</p>
-            <p class="service__price">A partir de R$ 8.000</p>
-          </article>
-          <article class="service">
-            <h3 class="service__name">Agent Build</h3>
-            <p class="service__desc">Construção e entrega de agentes sob medida com documentação.</p>
-            <p class="service__price">A partir de R$ 25.000</p>
-          </article>
-          <article class="service">
-            <h3 class="service__name">Agent Ops</h3>
-            <p class="service__desc">Operação gerenciada, monitoramento e melhoria contínua dos seus agentes.</p>
-            <p class="service__price">A partir de R$ 8.000/mês</p>
-          </article>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap footer__inner">
-      <a class="footer__word" href="#topo">kodaros</a>
-      <nav class="footer__links" aria-label="Redes sociais">
-        <a href="https://x.com/kodaros01" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined">close</span> X</a>
-        <a href="https://github.com/KelvinOliveiraCode" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined">code</span> GitHub</a>
-        <a href="https://www.linkedin.com/in/kelvin-oliveira-code/" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined">work</span> LinkedIn</a>
-      </nav>
-      <p class="footer__copy">Copyright 2026 kodaros</p>
     </div>
-  </footer>
+  </section>
 
-  <script src="script.js" defer></script>
+  <section class="section section--tight" id="newsletter-resumo">
+    <div class="wrap" data-reveal>
+      <p class="page-hero__label">Newsletter</p>
+      <h2 class="section__title">O Sinal Semanal</h2>
+      <p class="section__lead">Uma curadoria técnica sobre o ecossistema de agentes de IA, operada pelo nosso bot Hermes e revisada por humanos.</p>
+      <div class="edition">
+        <span class="edition__label">Prévia da próxima edição</span>
+        <p class="edition__title">Edição #042: O fim dos prompts mágicos e a era da operação de sistemas.</p>
+      </div>
+      <p style="margin-top: 32px;"><a class="btn btn--secondary" href="newsletter/index.html">Abrir a newsletter</a></p>
+    </div>
+  </section>
+
+  <section class="section" id="skills-resumo">
+    <div class="wrap" data-reveal>
+      <p class="page-hero__label">Skills operacionais</p>
+      <h2 class="section__title">Skills que executam</h2>
+      <p class="section__lead">Cada skill é uma unidade de trabalho com entrada, saída e critério de aceite. O catálogo reúne as versões Kodaros, reescritas e unificadas a partir das skills que usamos internamente.</p>
+      <div class="grid grid--3">
+        <article class="panel"><h3 class="panel__title">Koda-Prospect</h3><p class="panel__text">Qualificação autônoma de leads B2B e enriquecimento de dados em tempo real.</p><span class="panel__meta">Prospecção</span></article>
+        <article class="panel"><h3 class="panel__title">Hermes-Sync</h3><p class="panel__text">Gateway de comunicação multi-plataforma. Conecta agentes a WhatsApp, Telegram e Slack.</p><span class="panel__meta">Comunicação</span></article>
+        <article class="panel"><h3 class="panel__title">Deep-Refactor</h3><p class="panel__text">Auditoria de código e refatoração profunda para pipelines complexos.</p><span class="panel__meta">Engenharia</span></article>
+        <article class="panel"><h3 class="panel__title">Koda-Scribe</h3><p class="panel__text">Geração de conteúdo técnico, newsletters e posts para LinkedIn com tom de voz consistente.</p><span class="panel__meta">Conteúdo</span></article>
+        <article class="panel"><h3 class="panel__title">RAG-Guard</h3><p class="panel__text">Agente de suporte com validação em 4 camadas para setores regulados.</p><span class="panel__meta">Segurança</span></article>
+        <article class="panel"><h3 class="panel__title">Pix-Collect</h3><p class="panel__text">Agente de conciliação financeira e geração de links de pagamento, em breve.</p><span class="panel__meta">Finanças</span></article>
+      </div>
+      <p style="margin-top: 32px;"><a class="btn btn--primary" href="skills/index.html">Abrir o catálogo de skills</a></p>
+    </div>
+  </section>
+
+  <section class="section" id="agentes-resumo">
+    <div class="wrap" data-reveal>
+      <p class="page-hero__label">Área de ensino</p>
+      <h2 class="section__title">Entenda agentes por dentro</h2>
+      <p class="section__lead">Conceitos, termos, aplicações, ferramentas, guardrails e avaliação. Uma referência prática para quem decide, constrói ou opera agentes.</p>
+      <div class="grid grid--3">
+        <article class="panel"><h3 class="panel__title">Conceitos</h3><p class="panel__text">Loop de execução, ferramentas, memória, estado e handoff entre agentes.</p><a class="panel__meta" href="agentes/conceitos.html">Abrir</a></article>
+        <article class="panel"><h3 class="panel__title">Termos</h3><p class="panel__text">Glossário do vocabulário que aparece em especificações, logs e revisões.</p><a class="panel__meta" href="agentes/termos.html">Abrir</a></article>
+        <article class="panel"><h3 class="panel__title">Aplicações</h3><p class="panel__text">Onde um agente entra no processo e onde uma pessoa precisa revisar.</p><a class="panel__meta" href="agentes/aplicacoes.html">Abrir</a></article>
+        <article class="panel"><h3 class="panel__title">Ferramentas</h3><p class="panel__text">Harnesses, protocolos, frameworks de avaliação e observabilidade.</p><a class="panel__meta" href="agentes/ferramentas.html">Abrir</a></article>
+        <article class="panel"><h3 class="panel__title">Guardrails</h3><p class="panel__text">Permissões, sandboxes, validação em camadas e trilha de auditoria.</p><a class="panel__meta" href="agentes/guardrails.html">Abrir</a></article>
+        <article class="panel"><h3 class="panel__title">Avaliação</h3><p class="panel__text">Critérios observáveis para decidir se um agente está pronto para operar.</p><a class="panel__meta" href="agentes/avaliacao.html">Abrir</a></article>
+      </div>
+      <p style="margin-top: 32px;"><a class="btn btn--secondary" href="agentes/index.html">Entrar na área de agentes</a></p>
+    </div>
+  </section>
+
+  <section class="section" id="servicos-resumo">
+    <div class="wrap" data-reveal>
+      <p class="page-hero__label">Serviços</p>
+      <h2 class="section__title">O que oferecemos</h2>
+      <p class="section__lead">Venda de agentes, mentoria sobre agentes e aplicação de agentes em processos existentes. Escopo fechado antes de começar.</p>
+      <div class="grid grid--3">
+        <article class="panel"><h3 class="panel__title">Agentes sob medida</h3><p class="panel__text">Construção e entrega de agentes com documentação e critério de aceite.</p><span class="panel__meta">A partir de R$ 25.000</span></article>
+        <article class="panel"><h3 class="panel__title">Mentoria em agentes</h3><p class="panel__text">Trabalho guiado com seu time para tirar uma ideia do desenho à operação.</p><span class="panel__meta">A partir de R$ 8.000</span></article>
+        <article class="panel"><h3 class="panel__title">Aplicação em processos</h3><p class="panel__text">Operação gerenciada, monitoramento e melhoria contínua dos seus agentes.</p><span class="panel__meta">A partir de R$ 8.000 por mês</span></article>
+      </div>
+      <p style="margin-top: 32px;"><a class="btn btn--primary" href="servicos/index.html">Ver serviços</a></p>
+    </div>
+  </section>
+
+  <section class="section section--tight" id="sobre-resumo">
+    <div class="wrap" data-reveal>
+      <p class="page-hero__label">Sobre nós</p>
+      <h2 class="section__title">Engenharia antes de promessa</h2>
+      <p class="section__lead">A kodaros publica ferramentas, modelos de site, materiais e projetos funcionais. O mesmo rigor aparece nos agentes que construímos e operamos.</p>
+      <p><a class="btn btn--secondary" href="sobre/index.html">Conhecer a kodaros</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer__grid">
+    <div class="footer-brand">
+      <a class="footer-word" href="index.html">kodaros</a>
+      <p class="footer-statement">Agentes que fazem trabalho real. Construímos, publicamos e operamos.</p>
+      <a class="btn btn--primary" href="contato/index.html">Falar com a kodaros</a>
+      <div class="footer-social">
+        <a class="social" href="#" aria-label="Instagram, link oficial a confirmar"><img src="assets/svg/instagram.svg" alt=""></a>
+        <a class="social" href="#" aria-label="Facebook, link oficial a confirmar"><img src="assets/svg/facebook.svg" alt=""></a>
+      </div>
+      <p class="footer-note">Links oficiais de redes sociais a confirmar.</p>
+    </div>
+    <nav class="footer-col" aria-label="Navegação do produto"><h2>Produto</h2><a href="index.html">Landing</a><a href="skills/index.html">Skills</a><a href="newsletter/index.html">Newsletter</a><a href="agentes/index.html">Agentes</a></nav>
+    <nav class="footer-col" aria-label="Aprendizado"><h2>Aprendizado</h2><a href="agentes/conceitos.html">Conceitos</a><a href="agentes/termos.html">Termos</a><a href="agentes/aplicacoes.html">Aplicações</a><a href="agentes/ferramentas.html">Ferramentas</a><a href="agentes/guardrails.html">Guardrails</a><a href="agentes/avaliacao.html">Avaliação</a></nav>
+    <nav class="footer-col" aria-label="Empresa"><h2>Empresa</h2><a href="servicos/index.html">Serviços</a><a href="sobre/index.html">Sobre</a><a href="contato/index.html">Contato</a></nav>
+    <nav class="footer-col" aria-label="Recursos"><h2>Recursos</h2><a href="skills/README.md">Catálogo de skills</a><a href="newsletter/index.html">Sinal Semanal</a></nav>
+  </div>
+  <div class="wrap footer-bottom"><p>© 2026 kodaros. Todos os direitos reservados.</p><p class="status"><span class="status-dot"></span> Operando agentes em produção</p><p>Feito pela kodaros</p></div>
+</footer>
+
+<script src="script.js" defer></script>
 </body>
 </html>

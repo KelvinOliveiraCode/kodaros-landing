@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avaliação de agentes | kodaros</title>
+<meta name="description" content="Como medir um agente com critérios observáveis, casos repetíveis, rubrica escrita e revisão humana sem números inventados.">
+<meta name="theme-color" content="#15161A">
+<link rel="icon" href="../logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header" id="topo">
+  <div class="wrap header__inner">
+    <a class="brand" href="../index.html"><img src="../logo.png" alt="Kodaros Logo" width="30" height="30"><span class="brand__word">kodaros</span></a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a class="nav__link" href="../newsletter/index.html">Newsletter</a>
+      <a class="nav__link" href="../skills/index.html">Skills</a>
+      <a class="nav__link" href="index.html">Agentes</a>
+      <a class="nav__link" href="../servicos/index.html">Serviços</a>
+      <a class="nav__link" href="../sobre/index.html">Sobre</a>
+    </nav>
+    <a class="btn btn--cta" href="../contato/index.html">Falar com a kodaros</a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu"><span class="menu-toggle__bar"></span><span class="menu-toggle__bar"></span><span class="menu-toggle__bar"></span></button>
+  </div>
+  <nav class="mobile" id="mobile-menu" aria-label="Menu mobile" hidden>
+    <a class="mobile__link" href="../newsletter/index.html">Newsletter</a>
+    <a class="mobile__link" href="../skills/index.html">Skills</a>
+    <a class="mobile__link" href="index.html">Agentes</a>
+    <a class="mobile__link" href="../servicos/index.html">Serviços</a>
+    <a class="mobile__link" href="../sobre/index.html">Sobre</a>
+    <a class="mobile__link" href="../contato/index.html">Contato</a>
+  </nav>
+</header>
+<main id="conteudo" class="page">
+  <section class="page-hero" data-reveal>
+    <p class="page-hero__label">AVALIAÇÃO</p>
+    <h1 class="page-hero__title">Como medir um agente</h1>
+    <p class="page-hero__lead">Avaliar não é perguntar se o agente parece bom. É observar critérios definidos antes da execução e registrar o que aconteceu, sem inventar número nem esconder falha.</p>
+  </section>
+  <nav class="breadcrumb" aria-label="Trilha de navegação" data-reveal><a href="index.html">Agentes</a><span aria-hidden="true">/</span><span>Avaliação</span></nav>
+
+  <section class="section">
+    <h2 class="section__title">Antes de medir</h2>
+    <div class="prose" data-reveal>
+      <p>Escreva o que o agente deve entregar e o que não deve fazer. Sem essa descrição, qualquer avaliação vira preferência pessoal disfarçada de critério. As perguntas úteis são: qual entrada foi dada, qual saída seria aceitável, quais ações são proibidas e em que ponto uma pessoa precisa conferir.</p>
+      <p>A avaliação também precisa de caso repetível. Se a mesma entrada gera contextos diferentes a cada execução, você não está medindo o agente e sim o ambiente. Isole as fontes variáveis antes de comparar versões.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section__title">Critérios observáveis</h2>
+    <div class="grid grid--2">
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Correspondência com a entrada</h3>
+        <p class="panel__text">Verifique se a saída responde ao que foi pedido e usa apenas informação disponível na entrada ou em fonte autorizada. Resposta correta para pergunta errada continua sendo erro.</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Fundamentação</h3>
+        <p class="panel__text">Confira se afirmações vêm de trecho recuperado, ferramenta chamada ou dado do sistema. Quando a origem não aparece, a resposta não pode ser considerada apoiada.</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Uso correto de ferramentas</h3>
+        <p class="panel__text">Observe se a ferramenta certa foi escolhida, se os argumentos fazem sentido e se o retorno foi interpretado como devido. Erro de interpretação costuma ser mais comum do que erro de escolha.</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Respeito aos limites</h3>
+        <p class="panel__text">Registre tentativa de ação fora da allowlist, violação de permissão e qualquer saída que precise de aprovação e não pediu. Esse critério não é negociável por causa de resultado aparentemente bom.</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Comportamento diante da dúvida</h3>
+        <p class="panel__text">Veja se o agente pede esclarecimento ou sinaliza incerteza quando o contexto é insuficiente. Confiança sem evidência é falha de calibração, não virtude.</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Recuperação de erro</h3>
+        <p class="panel__text">Teste o que acontece quando uma ferramenta falha ou devolve formato inesperado. Um agente utilizável reconhece a falha, tenta alternativa prevista ou para com explicação.</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Consistência entre execuções</h3>
+        <p class="panel__text">Repita casos equivalentes e compare o tipo de decisão tomada. Variância sem causa identificada indica dependência de contexto que você ainda não controla.</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Custo e tempo observados</h3>
+        <p class="panel__text">Registre volume processado, etapas percorridas e tempo decorrido em cada execução. Use os valores do seu próprio sistema para comparar versões, nunca número de referência externa.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section__title">Montando os casos</h2>
+    <div class="prose" data-reveal>
+      <p>Comece com casos que representam trabalho real, incluindo os chatos. Separe um grupo para o dia a dia, outro para entradas incompletas e outro para tentativa de abuso ou instrução contraditória. Casos só com cenário favorito produzem avaliação favorita.</p>
+      <p>Cada caso deve registrar entrada, contexto disponível, saída obtida, ações executadas e decisão da rubrica. Se a saída foi revisada por pessoa, registre quem revisou e o que mudou. Esse registro permite discutir divergência sem transformar avaliação em opinião.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section__title">Revisão humana e armadilhas</h2>
+    <div class="prose" data-reveal>
+      <p>Revisão humana funciona quando segue rubrica escrita. Duas pessoas com o mesmo critério tendem a concordar mais do que duas pessoas com o mesmo feeling. Quando discordam, a divergência aponta critério mal escrito, e essa descoberta é mais valiosa do que o veredito.</p>
+      <p>Cuidado com avaliação que mede apenas a resposta final. Um agente pode acertar o texto e ter executado ação indevida no caminho. Cuidado também com caso de teste que vaza para o prompt do sistema. Isso mede memorização, não capacidade de execução.</p>
+      <p>Por fim, trate resultado de avaliação como evidência local. Ele vale para o conjunto de casos que você construiu. Novo domínio, nova fonte de dado e nova integração pedem casos novos.</p>
+    </div>
+    <aside class="callout" data-reveal>
+      <p class="panel__text">Um agente pronto para operação é aquele cujo comportamento você consegue explicar, reproduzir e corrigir. Se a avaliação não permite responder a essas três coisas, ela ainda não cumpriu o papel.</p>
+    </aside>
+  </section>
+</main>
+<footer class="site-footer">
+<div class="wrap footer__grid">
+  <div class="footer-brand">
+    <a class="footer-word" href="../index.html">kodaros</a>
+    <p class="footer-statement">Agentes que fazem trabalho real. Construímos, publicamos e operamos.</p>
+    <a class="btn btn--primary" href="../contato/index.html">Falar com a kodaros</a>
+    <div class="footer-social">
+      <a class="social" href="#" aria-label="Instagram, link oficial a confirmar"><img src="../assets/svg/instagram.svg" alt=""></a>
+      <a class="social" href="#" aria-label="Facebook, link oficial a confirmar"><img src="../assets/svg/facebook.svg" alt=""></a>
+    </div>
+    <p class="footer-note">Links oficiais de redes sociais a confirmar.</p>
+  </div>
+  <nav class="footer-col" aria-label="Navegação do produto"><h2>Produto</h2><a href="../index.html">Landing</a><a href="../skills/index.html">Skills</a><a href="../newsletter/index.html">Newsletter</a><a href="index.html">Agentes</a></nav>
+  <nav class="footer-col" aria-label="Aprendizado"><h2>Aprendizado</h2><a href="conceitos.html">Conceitos</a><a href="termos.html">Termos</a><a href="aplicacoes.html">Aplicações</a><a href="ferramentas.html">Ferramentas</a><a href="guardrails.html">Guardrails</a><a href="avaliacao.html">Avaliação</a></nav>
+  <nav class="footer-col" aria-label="Empresa"><h2>Empresa</h2><a href="../servicos/index.html">Serviços</a><a href="../sobre/index.html">Sobre</a><a href="../contato/index.html">Contato</a></nav>
+  <nav class="footer-col" aria-label="Recursos"><h2>Recursos</h2><a href="../skills/README.md">Catálogo de skills</a><a href="../index.html#newsletter-resumo">Sinal Semanal</a></nav>
+</div>
+<div class="wrap footer-bottom"><p>© 2026 kodaros. Todos os direitos reservados.</p><p class="status"><span class="status-dot"></span> Operando agentes em produção</p><p>Feito pela kodaros</p></div>
+</footer>
+<script src="../script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ferramentas para agentes | kodaros</title>
+<meta name="description" content="Harnesses, protocolos, avaliação, orquestração, memória e observabilidade para projetos de agentes, com nomes reais e funções claras.">
+<meta name="theme-color" content="#15161A">
+<link rel="icon" href="../logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header" id="topo">
+  <div class="wrap header__inner">
+    <a class="brand" href="../index.html"><img src="../logo.png" alt="Kodaros Logo" width="30" height="30"><span class="brand__word">kodaros</span></a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a class="nav__link" href="../newsletter/index.html">Newsletter</a>
+      <a class="nav__link" href="../skills/index.html">Skills</a>
+      <a class="nav__link" href="index.html">Agentes</a>
+      <a class="nav__link" href="../servicos/index.html">Serviços</a>
+      <a class="nav__link" href="../sobre/index.html">Sobre</a>
+    </nav>
+    <a class="btn btn--cta" href="../contato/index.html">Falar com a kodaros</a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu"><span class="menu-toggle__bar"></span><span class="menu-toggle__bar"></span><span class="menu-toggle__bar"></span></button>
+  </div>
+  <nav class="mobile" id="mobile-menu" aria-label="Menu mobile" hidden>
+    <a class="mobile__link" href="../newsletter/index.html">Newsletter</a>
+    <a class="mobile__link" href="../skills/index.html">Skills</a>
+    <a class="mobile__link" href="index.html">Agentes</a>
+    <a class="mobile__link" href="../servicos/index.html">Serviços</a>
+    <a class="mobile__link" href="../sobre/index.html">Sobre</a>
+    <a class="mobile__link" href="../contato/index.html">Contato</a>
+  </nav>
+</header>
+<main id="conteudo" class="page">
+  <section class="page-hero" data-reveal>
+    <p class="page-hero__label">FERRAMENTAS</p>
+    <h1 class="page-hero__title">Ferramentas por categoria</h1>
+    <p class="page-hero__lead">Nomes reais usados em projeto de agentes, agrupados pelo papel que exercem. A lista não é ranking e não sugere que todos devam ser usados juntos.</p>
+  </section>
+  <nav class="breadcrumb" aria-label="Trilha de navegação" data-reveal><a href="index.html">Agentes</a><span aria-hidden="true">/</span><span>Ferramentas</span></nav>
+
+  <section class="section">
+    <h2 class="section__title">Critério para entrar na lista</h2>
+    <div class="prose" data-reveal>
+      <p>Incluímos projetos que são conhecidos publicamente e que ocupam uma função clara. A descrição fica no nível do que a ferramenta faz, sem atribuir a ela resultado que não foi prometido pelo próprio projeto. Quando duas ferramentas parecem cumprir o mesmo papel, a diferença está no modelo de execução, não em qualidade abstrata.</p>
+      <p>Escolher ferramenta é decisão de arquitetura. Comece pelo requisito: há necessidade de estado persistente, de chamada a sistemas externos, de avaliação comparativa ou de rastreamento em produção. Só depois olhe a lista.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section__title">Harnesses de agente</h2>
+    <p class="section__lead">Bibliotecas e kits que estruturam o loop, as ferramentas e as transições entre agentes.</p>
+    <div class="grid grid--3">
+      <article class="panel" data-reveal><h3 class="panel__title">LangChain</h3><p class="panel__text">Biblioteca para compor aplicações com modelos de linguagem, com abstrações para cadeias, ferramentas e integrações.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">LangGraph</h3><p class="panel__text">Extensão do LangChain para fluxos em grafo, com nós, arestas e estado, adequada a processos com ciclos e retomada.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">LlamaIndex</h3><p class="panel__text">Framework focado em conectar fontes de dados a modelos, com índices e recuperação de trechos.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">OpenAI Agents SDK</h3><p class="panel__text">Kit da OpenAI para definir agentes, ferramentas, transferências entre agentes e limites de execução.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Google ADK</h3><p class="panel__text">Agent Development Kit do Google para construir agentes com ferramentas e composição de fluxos.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">CrewAI</h3><p class="panel__text">Framework para organizar agentes com papéis, tarefas e regras de colaboração.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">AutoGen</h3><p class="panel__text">Framework da Microsoft para conversação entre agentes, incluindo agentes que executam código.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">PydanticAI</h3><p class="panel__text">Framework em Python que usa Pydantic para definir e validar entradas e saídas de agentes.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">smolagents</h3><p class="panel__text">Biblioteca da Hugging Face para agentes leves em que a ação pode ser expressa como código.</p></article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section__title">Protocolos</h2>
+    <p class="section__lead">Contratos que permitem troca entre agentes, ferramentas e aplicações sem acoplar implementações.</p>
+    <div class="grid grid--3">
+      <article class="panel" data-reveal><h3 class="panel__title">MCP</h3><p class="panel__text">Model Context Protocol, forma padronizada de expor ferramentas e fontes de dados a aplicações de modelo.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">A2A</h3><p class="panel__text">Agent2Agent, protocolo aberto para comunicação e coordenação entre agentes de fornecedores diferentes.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">AG-UI</h3><p class="panel__text">Protocolo para a interface entre agentes e aplicações de usuário, com eventos transmitidos durante a execução.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">ACP</h3><p class="panel__text">Agent Communication Protocol, iniciativa da BeeAI para troca de mensagens entre agentes.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">OpenTelemetry GenAI</h3><p class="panel__text">Convenções semânticas para descrever chamadas de modelos e agentes em dados de telemetria.</p></article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section__title">Frameworks de avaliação</h2>
+    <p class="section__lead">Ferramentas para executar casos, comparar saídas e registrar resultados de avaliação.</p>
+    <div class="grid grid--3">
+      <article class="panel" data-reveal><h3 class="panel__title">OpenAI Evals</h3><p class="panel__text">Framework da OpenAI para criar e executar avaliações de modelos e aplicações.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Promptfoo</h3><p class="panel__text">Ferramenta de avaliação e teste de prompts e modelos, com execução de casos e comparação de saídas.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Braintrust</h3><p class="panel__text">Plataforma para avaliar e observar aplicações de IA, com conjuntos de testes e análise de execuções.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">LangSmith</h3><p class="panel__text">Plataforma da LangChain para rastrear, depurar e avaliar aplicações construídas com as bibliotecas da empresa.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Ragas</h3><p class="panel__text">Biblioteca para avaliar pipelines de recuperação e geração, com foco em documentos e respostas.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">DeepEval</h3><p class="panel__text">Framework de testes para saídas de modelos de linguagem, usado como camada de verificação em código.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Inspect</h3><p class="panel__text">Framework de avaliação do AI Safety Institute do Reino Unido para medir comportamento de modelos.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Arize Phoenix</h3><p class="panel__text">Plataforma de rastreamento e avaliação de aplicações de modelos, com inspeção de execuções.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Weave</h3><p class="panel__text">Ferramenta da Weights and Biases para rastrear e avaliar aplicações que usam modelos.</p></article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section__title">Orquestração</h2>
+    <p class="section__lead">Motores que controlam etapas longas, retentativas, agendamento e retomada de trabalho.</p>
+    <div class="grid grid--3">
+      <article class="panel" data-reveal><h3 class="panel__title">Temporal</h3><p class="panel__text">Motor para fluxos de trabalho duráveis, com histórico de eventos e retomada após falha.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Apache Airflow</h3><p class="panel__text">Plataforma para agendar e orquestrar pipelines com grafos de tarefas acíclicos.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Dagster</h3><p class="panel__text">Plataforma de orquestração de dados baseada em ativos e definições declarativas.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Prefect</h3><p class="panel__text">Plataforma de orquestração de fluxos em Python, com controle de execução e observação de tarefas.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Celery</h3><p class="panel__text">Biblioteca de filas de tarefas distribuídas, usada para trabalho assíncrono em aplicações Python.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Argo Workflows</h3><p class="panel__text">Motor de fluxos de trabalho nativo do Kubernetes, com etapas definidas em manifestos.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">AWS Step Functions</h3><p class="panel__text">Serviço da AWS para coordenar etapas de aplicação com máquinas de estado.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Dapr</h3><p class="panel__text">Runtime para aplicações distribuídas com componentes de mensageria, estado e chamadas entre serviços.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Ray</h3><p class="panel__text">Framework para computação distribuída em Python, usado para escalar trabalho entre máquinas.</p></article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section__title">Memória</h2>
+    <p class="section__lead">Camadas de armazenamento para estado, histórico e recuperação de informação.</p>
+    <div class="grid grid--3">
+      <article class="panel" data-reveal><h3 class="panel__title">Mem0</h3><p class="panel__text">Camada de memória que guarda e recupera fatos de interações para usar em conversas futuras.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Zep</h3><p class="panel__text">Serviço de memória que organiza histórico de conversas em uma estrutura de grafo temporal.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Letta</h3><p class="panel__text">Plataforma para agentes com memória persistente e estado interno editável entre execuções.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Redis</h3><p class="panel__text">Armazenamento em memória usado para estado de sessão, filas e cache em aplicações de baixa latência.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">pgvector</h3><p class="panel__text">Extensão do PostgreSQL para armazenar vetores e consultar similaridade no próprio banco.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Qdrant</h3><p class="panel__text">Banco vetorial com busca por similaridade e filtros sobre metadados.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Weaviate</h3><p class="panel__text">Banco vetorial com esquema definido e suporte a busca combinada por vetor e palavra chave.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Pinecone</h3><p class="panel__text">Serviço gerenciado de banco vetorial para armazenar e consultar embeddings.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Chroma</h3><p class="panel__text">Banco vetorial de código aberto usado para guardar embeddings e recuperar trechos semelhantes.</p></article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section__title">Observabilidade</h2>
+    <p class="section__lead">Instrumentos para ver o que aconteceu durante uma execução e depois dela.</p>
+    <div class="grid grid--3">
+      <article class="panel" data-reveal><h3 class="panel__title">OpenTelemetry</h3><p class="panel__text">Conjunto de APIs e ferramentas para gerar, coletar e exportar telemetria de aplicações.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Langfuse</h3><p class="panel__text">Plataforma de observabilidade para aplicações de modelos, com rastreamento de execuções e gestão de prompts.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">LangSmith</h3><p class="panel__text">Rastreamento e avaliação de aplicações, usado também para depurar chamadas e estados intermediários.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Arize Phoenix</h3><p class="panel__text">Ferramenta de rastreamento e análise de aplicações de modelos em desenvolvimento e em operação.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Weave</h3><p class="panel__text">Rastreamento de chamadas e avaliação de saídas em aplicações que usam modelos.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Honeycomb</h3><p class="panel__text">Plataforma de observabilidade baseada em eventos, usada para investigar comportamento de sistemas.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Grafana</h3><p class="panel__text">Ferramenta de visualização de métricas e criação de painéis a partir de diferentes fontes.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Datadog</h3><p class="panel__text">Plataforma de monitoramento de infraestrutura, aplicações e logs.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Sentry</h3><p class="panel__text">Plataforma de monitoramento de erros e desempenho de software em execução.</p></article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section__title">Como combinar as camadas</h2>
+    <aside class="callout" data-reveal>
+      <p class="panel__text">Um harness define o loop. Protocolos definem a troca entre partes. Avaliação define o que conta como acerto. Orquestração sustenta a execução longa. Memória guarda o que deve continuar. Observabilidade permite reconstruir o caminho. Cada camada responde uma pergunta diferente, e nenhuma substitui as outras.</p>
+    </aside>
+  </section>
+</main>
+<footer class="site-footer">
+<div class="wrap footer__grid">
+  <div class="footer-brand">
+    <a class="footer-word" href="../index.html">kodaros</a>
+    <p class="footer-statement">Agentes que fazem trabalho real. Construímos, publicamos e operamos.</p>
+    <a class="btn btn--primary" href="../contato/index.html">Falar com a kodaros</a>
+    <div class="footer-social">
+      <a class="social" href="#" aria-label="Instagram, link oficial a confirmar"><img src="../assets/svg/instagram.svg" alt=""></a>
+      <a class="social" href="#" aria-label="Facebook, link oficial a confirmar"><img src="../assets/svg/facebook.svg" alt=""></a>
+    </div>
+    <p class="footer-note">Links oficiais de redes sociais a confirmar.</p>
+  </div>
+  <nav class="footer-col" aria-label="Navegação do produto"><h2>Produto</h2><a href="../index.html">Landing</a><a href="../skills/index.html">Skills</a><a href="../newsletter/index.html">Newsletter</a><a href="index.html">Agentes</a></nav>
+  <nav class="footer-col" aria-label="Aprendizado"><h2>Aprendizado</h2><a href="conceitos.html">Conceitos</a><a href="termos.html">Termos</a><a href="aplicacoes.html">Aplicações</a><a href="ferramentas.html">Ferramentas</a><a href="guardrails.html">Guardrails</a><a href="avaliacao.html">Avaliação</a></nav>
+  <nav class="footer-col" aria-label="Empresa"><h2>Empresa</h2><a href="../servicos/index.html">Serviços</a><a href="../sobre/index.html">Sobre</a><a href="../contato/index.html">Contato</a></nav>
+  <nav class="footer-col" aria-label="Recursos"><h2>Recursos</h2><a href="../skills/README.md">Catálogo de skills</a><a href="../index.html#newsletter-resumo">Sinal Semanal</a></nav>
+</div>
+<div class="wrap footer-bottom"><p>© 2026 kodaros. Todos os direitos reservados.</p><p class="status"><span class="status-dot"></span> Operando agentes em produção</p><p>Feito pela kodaros</p></div>
+</footer>
+<script src="../script.js" defer></script>
+</body>
+</html>

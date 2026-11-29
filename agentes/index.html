@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agentes | kodaros</title>
+<meta name="description" content="Área de ensino da kodaros sobre agentes de software. Conceitos, termos, aplicações, ferramentas, guardrails e avaliação em uma trilha de leitura.">
+<meta name="theme-color" content="#15161A">
+<link rel="icon" href="../logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header" id="topo">
+  <div class="wrap header__inner">
+    <a class="brand" href="../index.html"><img src="../logo.png" alt="Kodaros Logo" width="30" height="30"><span class="brand__word">kodaros</span></a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a class="nav__link" href="../newsletter/index.html">Newsletter</a>
+      <a class="nav__link" href="../skills/index.html">Skills</a>
+      <a class="nav__link" href="index.html">Agentes</a>
+      <a class="nav__link" href="../servicos/index.html">Serviços</a>
+      <a class="nav__link" href="../sobre/index.html">Sobre</a>
+    </nav>
+    <a class="btn btn--cta" href="../contato/index.html">Falar com a kodaros</a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu"><span class="menu-toggle__bar"></span><span class="menu-toggle__bar"></span><span class="menu-toggle__bar"></span></button>
+  </div>
+  <nav class="mobile" id="mobile-menu" aria-label="Menu mobile" hidden>
+    <a class="mobile__link" href="../newsletter/index.html">Newsletter</a>
+    <a class="mobile__link" href="../skills/index.html">Skills</a>
+    <a class="mobile__link" href="index.html">Agentes</a>
+    <a class="mobile__link" href="../servicos/index.html">Serviços</a>
+    <a class="mobile__link" href="../sobre/index.html">Sobre</a>
+    <a class="mobile__link" href="../contato/index.html">Contato</a>
+  </nav>
+</header>
+<main id="conteudo" class="page">
+  <section class="page-hero" data-reveal>
+    <p class="page-hero__label">ÁREA DE ENSINO</p>
+    <h1 class="page-hero__title">Agentes que fazem trabalho real</h1>
+    <p class="page-hero__lead">Esta é a área de ensino da kodaros sobre agentes de software. Ela reúne o que precisamos para desenhar, construir, operar e medir um agente. A leitura começa no loop de execução e termina na avaliação, sem promessas de resultado e sem números soltos.</p>
+  </section>
+  <nav class="breadcrumb" aria-label="Trilha de navegação" data-reveal><a href="../index.html">Início</a><span aria-hidden="true">/</span><span>Agentes</span></nav>
+
+  <section class="section">
+    <h2 class="section__title">Por onde começar</h2>
+    <p class="section__lead">Se você nunca montou um agente, leia conceitos antes de ferramentas. Se já montou, comece por guardrails e avaliação.</p>
+    <div class="prose" data-reveal>
+      <p>Um agente não é um chat com um nome diferente. É um programa que recebe um objetivo, escolhe ações, usa ferramentas, observa o que aconteceu e continua até que uma condição de parada seja atendida. Entender essa mecânica vem antes de escolher biblioteca, modelo ou fornecedor. Sem ela, qualquer decisão técnica vira palpite.</p>
+      <p>A trilha abaixo foi organizada na ordem em que costumamos usar essas ideias em projeto real. Primeiro definimos o que é um agente e quais peças o compõem. Depois fixamos a linguagem para que equipe, cliente e sistema estejam falando da mesma coisa. Em seguida olhamos onde a função faz sentido no negócio, quais ferramentas sustentam a implementação, quais limites impedem dano e como medir o que foi entregue.</p>
+      <p>Cada página pode ser lida sozinha. Os links entre elas existem para que você possa voltar uma etapa quando uma dúvida aparecer. Não há ordem obrigatória, mas há uma ordem que evita retrabalho e discussão vaga sobre o que seria um agente.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section__title">O mapa da área</h2>
+    <p class="section__lead">Seis páginas, cada uma com uma função específica na trilha.</p>
+    <div class="grid grid--3">
+      <article class="panel" data-reveal>
+        <h3 class="panel__title"><a href="conceitos.html">Conceitos</a></h3>
+        <p class="panel__text">As peças que compõem um agente: loop de execução, ferramentas, memória, estado, planejamento, handoff, autonomia supervisionada, persistência e operação com mais de um agente.</p>
+        <p class="panel__meta">Fundamento</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title"><a href="termos.html">Termos</a></h3>
+        <p class="panel__text">Glossário de vocabulário usado em projetos de agentes. Cada entrada tem uma explicação curta, pensada para alinhar equipas, clientes e documentação.</p>
+        <p class="panel__meta">Linguagem comum</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title"><a href="aplicacoes.html">Aplicações</a></h3>
+        <p class="panel__text">Funções de negócio onde um agente pode trabalhar. Para cada uma, descrevemos a entrada, a saída esperada e o ponto em que uma pessoa revisa o resultado.</p>
+        <p class="panel__meta">Escopo</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title"><a href="ferramentas.html">Ferramentas</a></h3>
+        <p class="panel__text">Harnesses de agente, protocolos, avaliação, orquestração, memória e observabilidade. Nomes reais, com a função que cada projeto exerce na arquitetura.</p>
+        <p class="panel__meta">Implementação</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title"><a href="guardrails.html">Guardrails</a></h3>
+        <p class="panel__text">Permissões, allowlist, sandboxes, validação em camadas, aprovação humana, trilha de auditoria e rollback. A parte que decide o que o agente não pode fazer.</p>
+        <p class="panel__meta">Controle</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title"><a href="avaliacao.html">Avaliação</a></h3>
+        <p class="panel__text">Como medir um agente com critérios observáveis. Casos de teste, rubrica, revisão humana e registro do que aconteceu em cada execução.</p>
+        <p class="panel__meta">Medição</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section__title">Como usar este material</h2>
+    <div class="prose" data-reveal>
+      <p>Uma página de ensino só presta se ela mudar uma decisão. Ao ler conceitos, procure identificar no seu próprio fluxo onde está o loop, onde está o estado e onde uma pessoa precisa intervir. Ao lermos aplicações, compare a entrada e a saída descritas com os dados que você realmente tem disponíveis. Se a entrada não existe com qualidade, o agente não resolve o problema.</p>
+      <p>Na prática, recomendamos percorrer a área em duas passagens. A primeira é rápida, só para montar o mapa mental. A segunda acontece durante um projeto, quando cada página é consultada no momento em que a decisão aparece. É assim que termos deixam de ser palavra bonita em slide e passam a orientar código, revisão e conversa com o cliente.</p>
+      <p>Guarde as dúvidas que sobrarem. Elas costumam indicar qual etapa do seu processo ainda não foi especificada, e não uma falha do material.</p>
+    </div>
+    <nav class="link-list" aria-label="Páginas da área" data-reveal>
+      <a href="conceitos.html">Conceitos</a>
+      <a href="termos.html">Termos</a>
+      <a href="aplicacoes.html">Aplicações</a>
+      <a href="ferramentas.html">Ferramentas</a>
+      <a href="guardrails.html">Guardrails</a>
+      <a href="avaliacao.html">Avaliação</a>
+    </nav>
+  </section>
+
+  <section class="section">
+    <h2 class="section__title">O que você não vai encontrar aqui</h2>
+    <aside class="callout" data-reveal>
+      <p class="panel__text">Não há depoimentos, selos, estatísticas de mercado ou promessa de economia. Não há número que não possa ser conferido no próprio sistema. O que existe é descrição de mecanismo, limite e critério, escrita para quem precisa responder por aquilo que o agente faz.</p>
+      <p class="panel__meta">Critério editorial</p>
+    </aside>
+  </section>
+</main>
+<footer class="site-footer">
+<div class="wrap footer__grid">
+  <div class="footer-brand">
+    <a class="footer-word" href="../index.html">kodaros</a>
+    <p class="footer-statement">Agentes que fazem trabalho real. Construímos, publicamos e operamos.</p>
+    <a class="btn btn--primary" href="../contato/index.html">Falar com a kodaros</a>
+    <div class="footer-social">
+      <a class="social" href="#" aria-label="Instagram, link oficial a confirmar"><img src="../assets/svg/instagram.svg" alt=""></a>
+      <a class="social" href="#" aria-label="Facebook, link oficial a confirmar"><img src="../assets/svg/facebook.svg" alt=""></a>
+    </div>
+    <p class="footer-note">Links oficiais de redes sociais a confirmar.</p>
+  </div>
+  <nav class="footer-col" aria-label="Navegação do produto"><h2>Produto</h2><a href="../index.html">Landing</a><a href="../skills/index.html">Skills</a><a href="../newsletter/index.html">Newsletter</a><a href="index.html">Agentes</a></nav>
+  <nav class="footer-col" aria-label="Aprendizado"><h2>Aprendizado</h2><a href="conceitos.html">Conceitos</a><a href="termos.html">Termos</a><a href="aplicacoes.html">Aplicações</a><a href="ferramentas.html">Ferramentas</a><a href="guardrails.html">Guardrails</a><a href="avaliacao.html">Avaliação</a></nav>
+  <nav class="footer-col" aria-label="Empresa"><h2>Empresa</h2><a href="../servicos/index.html">Serviços</a><a href="../sobre/index.html">Sobre</a><a href="../contato/index.html">Contato</a></nav>
+  <nav class="footer-col" aria-label="Recursos"><h2>Recursos</h2><a href="../skills/README.md">Catálogo de skills</a><a href="../index.html#newsletter-resumo">Sinal Semanal</a></nav>
+</div>
+<div class="wrap footer-bottom"><p>© 2026 kodaros. Todos os direitos reservados.</p><p class="status"><span class="status-dot"></span> Operando agentes em produção</p><p>Feito pela kodaros</p></div>
+</footer>
+<script src="../script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Termos de agentes | kodaros</title>
+<meta name="description" content="Glossário de termos usados em projetos de agentes de software, com explicações curtas e linguagem alinhada entre equipe e cliente.">
+<meta name="theme-color" content="#15161A">
+<link rel="icon" href="../logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header" id="topo">
+  <div class="wrap header__inner">
+    <a class="brand" href="../index.html"><img src="../logo.png" alt="Kodaros Logo" width="30" height="30"><span class="brand__word">kodaros</span></a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a class="nav__link" href="../newsletter/index.html">Newsletter</a>
+      <a class="nav__link" href="../skills/index.html">Skills</a>
+      <a class="nav__link" href="index.html">Agentes</a>
+      <a class="nav__link" href="../servicos/index.html">Serviços</a>
+      <a class="nav__link" href="../sobre/index.html">Sobre</a>
+    </nav>
+    <a class="btn btn--cta" href="../contato/index.html">Falar com a kodaros</a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu"><span class="menu-toggle__bar"></span><span class="menu-toggle__bar"></span><span class="menu-toggle__bar"></span></button>
+  </div>
+  <nav class="mobile" id="mobile-menu" aria-label="Menu mobile" hidden>
+    <a class="mobile__link" href="../newsletter/index.html">Newsletter</a>
+    <a class="mobile__link" href="../skills/index.html">Skills</a>
+    <a class="mobile__link" href="index.html">Agentes</a>
+    <a class="mobile__link" href="../servicos/index.html">Serviços</a>
+    <a class="mobile__link" href="../sobre/index.html">Sobre</a>
+    <a class="mobile__link" href="../contato/index.html">Contato</a>
+  </nav>
+</header>
+<main id="conteudo" class="page">
+  <section class="page-hero" data-reveal>
+    <p class="page-hero__label">TERMOS</p>
+    <h1 class="page-hero__title">Glossário de agentes</h1>
+    <p class="page-hero__lead">Vocabulário usado em projeto, código e revisão. As entradas são curtas de propósito: servem para alinhar linguagem, não para substituir leitura técnica mais funda.</p>
+  </section>
+  <nav class="breadcrumb" aria-label="Trilha de navegação" data-reveal><a href="index.html">Agentes</a><span aria-hidden="true">/</span><span>Termos</span></nav>
+
+  <section class="section">
+    <h2 class="section__title">Como ler este glossário</h2>
+    <div class="prose" data-reveal>
+      <p>Um termo técnico só é útil quando reduz ambiguidade. Aqui, cada entrada descreve o que a coisa é e em que momento ela aparece em um projeto. Quando duas palavras parecem próximas, a diferença está no papel que cada uma exerce no loop de execução.</p>
+      <p>Este glossário não contém sigla inventada, nome de produto fictício ou definição de marketing. Quando um termo tem mais de um sentido, optamos pelo sentido mais usado em engenharia de agentes de software.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section__title">Entradas</h2>
+    <div class="grid grid--3">
+      <article class="panel" data-reveal><h3 class="panel__title">Agente</h3><p class="panel__text">Programa que persegue um objetivo por meio de um loop de decisão, ação e observação, dentro de limites definidos.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Modelo de linguagem</h3><p class="panel__text">Modelo que processa e gera texto. Em um agente, ele participa da decisão, mas não executa ações por conta própria.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Prompt de sistema</h3><p class="panel__text">Instrução de base que define papel, limites e formato esperado. Ela acompanha a execução e orienta as decisões seguintes.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Mensagem</h3><p class="panel__text">Unidade de contexto trocada entre sistema, usuário, modelo e ferramentas. O histórico de mensagens costuma ser a memória imediata do agente.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Token</h3><p class="panel__text">Menor unidade que o modelo lê e produz. Serve para medir tamanho de contexto e volume processado em uma execução.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Janela de contexto</h3><p class="panel__text">Limite de informação que o modelo consegue considerar de uma vez. Quando o histórico passa desse limite, é preciso resumir ou recuperar trechos.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Ferramenta</h3><p class="panel__text">Função externa que o agente pode chamar, com nome, parâmetros e retorno definidos. É a interface entre decisão e efeito no mundo.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Chamada de ferramenta</h3><p class="panel__text">Formato pelo qual o modelo pede a execução de uma função. O sistema executa a função e devolve o resultado como nova mensagem.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">MCP</h3><p class="panel__text">Model Context Protocol, protocolo aberto para expor ferramentas e fontes de dados a aplicações de modelo de forma padronizada.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">RAG</h3><p class="panel__text">Geração aumentada por recuperação. Consiste em buscar trechos relevantes em uma base e incluir esses trechos no contexto antes de gerar a resposta.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Embedding</h3><p class="panel__text">Representação vetorial de um texto usada para comparar significado. É a base da busca por similaridade em documentos.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Banco vetorial</h3><p class="panel__text">Armazenamento especializado em vetores que permite consultar os trechos mais próximos de uma pergunta.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Grounding</h3><p class="panel__text">Prática de apoiar a resposta em evidência recuperada de uma fonte, em vez de depender apenas do que o modelo aprendeu.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Alucinação</h3><p class="panel__text">Resposta plausível, mas não apoiada nos dados disponíveis. Em agentes, costuma aparecer quando a ferramenta não retorna o que era esperado.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">ReAct</h3><p class="panel__text">Padrão em que o modelo alterna entre raciocínio curto e chamada de ferramenta, usando a observação obtida para decidir o próximo passo.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Chain of thought</h3><p class="panel__text">Sequência de raciocínio intermediário escrita antes da resposta final. Pode ajudar em tarefas complexas e também torna o processo mais longo.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Temperatura</h3><p class="panel__text">Parâmetro que controla a aleatoriedade da geração. Valores mais baixos favorecem repetibilidade, valores mais altos favorecem variedade.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Saída estruturada</h3><p class="panel__text">Resposta gerada em formato definido, como um objeto com campos. Facilita a validação automática antes de seguir o fluxo.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Schema</h3><p class="panel__text">Descrição formal dos campos e tipos esperados. É usado tanto para parâmetros de ferramenta quanto para validar a saída do agente.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Estado</h3><p class="panel__text">Conjunto de valores que representam o progresso da tarefa. Permite inspecionar, retomar e interromper uma execução.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Memória episódica</h3><p class="panel__text">Registro de eventos de uma execução ou de interações passadas. Serve para continuar trabalho sem repetir perguntas já respondidas.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Handoff</h3><p class="panel__text">Passagem de contexto entre agentes ou para uma pessoa. Um handoff útil informa o que foi feito, o que ficou pendente e qual decisão tomada.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Guardrail</h3><p class="panel__text">Regra que limita o comportamento do agente, seja no prompt, na validação da saída ou no controle de permissões do sistema.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Trilha de auditoria</h3><p class="panel__text">Registro ordenado das ações do agente, com entrada, decisão, ferramenta chamada e resultado. Permite reconstruir o que aconteceu.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Trace</h3><p class="panel__text">Registro de uma execução completa, decomposta em etapas. É a unidade usada para depurar e revisar comportamento.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Eval</h3><p class="panel__text">Avaliação sistemática de um agente diante de casos definidos. Compara saída observada com critério previamente escrito.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Rubrica</h3><p class="panel__text">Conjunto de critérios e níveis usado para julgar uma saída. Reduz a dependência de opinião individual na revisão.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Prompt injection</h3><p class="panel__text">Tentativa de fazer o agente seguir instrução vinda de dado externo, como um documento ou uma mensagem, em vez da instrução original.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Sandbox</h3><p class="panel__text">Ambiente isolado onde o agente pode executar código ou tocar arquivos sem acessar sistemas de produção.</p></article>
+      <article class="panel" data-reveal><h3 class="panel__title">Idempotência</h3><p class="panel__text">Propriedade de uma operação que pode ser repetida sem produzir efeito extra. É essencial em ações como cobrança e envio de mensagem.</p></article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section__title">Depois do glossário</h2>
+    <div class="prose" data-reveal>
+      <p>Se alguma entrada ainda soa abstrata, procure o termo na página de conceitos, onde ele aparece dentro de uma explicação maior. Se o objetivo for escolher implementação, siga para ferramentas. Se o objetivo forlimitar risco, siga para guardrails.</p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+<div class="wrap footer__grid">
+  <div class="footer-brand">
+    <a class="footer-word" href="../index.html">kodaros</a>
+    <p class="footer-statement">Agentes que fazem trabalho real. Construímos, publicamos e operamos.</p>
+    <a class="btn btn--primary" href="../contato/index.html">Falar com a kodaros</a>
+    <div class="footer-social">
+      <a class="social" href="#" aria-label="Instagram, link oficial a confirmar"><img src="../assets/svg/instagram.svg" alt=""></a>
+      <a class="social" href="#" aria-label="Facebook, link oficial a confirmar"><img src="../assets/svg/facebook.svg" alt=""></a>
+    </div>
+    <p class="footer-note">Links oficiais de redes sociais a confirmar.</p>
+  </div>
+  <nav class="footer-col" aria-label="Navegação do produto"><h2>Produto</h2><a href="../index.html">Landing</a><a href="../skills/index.html">Skills</a><a href="../newsletter/index.html">Newsletter</a><a href="index.html">Agentes</a></nav>
+  <nav class="footer-col" aria-label="Aprendizado"><h2>Aprendizado</h2><a href="conceitos.html">Conceitos</a><a href="termos.html">Termos</a><a href="aplicacoes.html">Aplicações</a><a href="ferramentas.html">Ferramentas</a><a href="guardrails.html">Guardrails</a><a href="avaliacao.html">Avaliação</a></nav>
+  <nav class="footer-col" aria-label="Empresa"><h2>Empresa</h2><a href="../servicos/index.html">Serviços</a><a href="../sobre/index.html">Sobre</a><a href="../contato/index.html">Contato</a></nav>
+  <nav class="footer-col" aria-label="Recursos"><h2>Recursos</h2><a href="../skills/README.md">Catálogo de skills</a><a href="../index.html#newsletter-resumo">Sinal Semanal</a></nav>
+</div>
+<div class="wrap footer-bottom"><p>© 2026 kodaros. Todos os direitos reservados.</p><p class="status"><span class="status-dot"></span> Operando agentes em produção</p><p>Feito pela kodaros</p></div>
+</footer>
+<script src="../script.js" defer></script>
+</body>
+</html>

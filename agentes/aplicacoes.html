@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aplicações de agentes | kodaros</title>
+<meta name="description" content="Aplicações de agentes por função de negócio, com entrada, saída esperada e ponto de revisão humana em cada caso.">
+<meta name="theme-color" content="#15161A">
+<link rel="icon" href="../logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header" id="topo">
+  <div class="wrap header__inner">
+    <a class="brand" href="../index.html"><img src="../logo.png" alt="Kodaros Logo" width="30" height="30"><span class="brand__word">kodaros</span></a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a class="nav__link" href="../newsletter/index.html">Newsletter</a>
+      <a class="nav__link" href="../skills/index.html">Skills</a>
+      <a class="nav__link" href="index.html">Agentes</a>
+      <a class="nav__link" href="../servicos/index.html">Serviços</a>
+      <a class="nav__link" href="../sobre/index.html">Sobre</a>
+    </nav>
+    <a class="btn btn--cta" href="../contato/index.html">Falar com a kodaros</a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu"><span class="menu-toggle__bar"></span><span class="menu-toggle__bar"></span><span class="menu-toggle__bar"></span></button>
+  </div>
+  <nav class="mobile" id="mobile-menu" aria-label="Menu mobile" hidden>
+    <a class="mobile__link" href="../newsletter/index.html">Newsletter</a>
+    <a class="mobile__link" href="../skills/index.html">Skills</a>
+    <a class="mobile__link" href="index.html">Agentes</a>
+    <a class="mobile__link" href="../servicos/index.html">Serviços</a>
+    <a class="mobile__link" href="../sobre/index.html">Sobre</a>
+    <a class="mobile__link" href="../contato/index.html">Contato</a>
+  </nav>
+</header>
+<main id="conteudo" class="page">
+  <section class="page-hero" data-reveal>
+    <p class="page-hero__label">APLICAÇÕES</p>
+    <h1 class="page-hero__title">Onde o agente entra no negócio</h1>
+    <p class="page-hero__lead">Funções onde um agente pode trabalhar de forma útil. Cada caso descrito aqui traz entrada, saída e ponto de revisão humana, porque sem esses três elementos não existe escopo verificável.</p>
+  </section>
+  <nav class="breadcrumb" aria-label="Trilha de navegação" data-reveal><a href="index.html">Agentes</a><span aria-hidden="true">/</span><span>Aplicações</span></nav>
+
+  <section class="section">
+    <h2 class="section__title">Escopo antes de automação</h2>
+    <div class="prose" data-reveal>
+      <p>Uma aplicação só é candidata a agente quando a entrada existe em algum lugar, a saída pode ser reconhecida por quem pediu e o erro tem consequência conhecida. Se a entrada estiver espalhada em conversas informais, o primeiro trabalho é organizar dado, não contratar modelo.</p>
+      <p>O ponto de revisão humana é o que separa piloto de operação. Ele define em que momento uma pessoa entra, o que ela vê e o que ela pode mudar. Em funções de baixo risco, a revisão pode ser amostragem. Em funções com efeito externo ou financeiro, ela acontece antes da ação.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section__title">Funções de negócio</h2>
+    <div class="grid grid--2">
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Atendimento ao cliente</h3>
+        <p class="panel__meta">Entrada</p>
+        <p class="panel__text">Mensagem do cliente, histórico da conta e base de política de atendimento.</p>
+        <p class="panel__meta">Saída</p>
+        <p class="panel__text">Resposta fundamentada ou encaminhamento para uma pessoa, com resumo do que foi entendido.</p>
+        <p class="panel__meta">Revisão humana</p>
+        <p class="panel__text">Atendente revisa casos que envolvem valor, reclamação ou dado sensível antes do envio.</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Vendas</h3>
+        <p class="panel__meta">Entrada</p>
+        <p class="panel__text">Dados do lead, interações anteriores e catálogo com condições vigentes.</p>
+        <p class="panel__meta">Saída</p>
+        <p class="panel__text">Resposta comercial com opções disponíveis e registro da próxima etapa no sistema de vendas.</p>
+        <p class="panel__meta">Revisão humana</p>
+        <p class="panel__text">Vendedor confere proposta antes de enviar e aprova qualquer condição fora da tabela.</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Operações internas</h3>
+        <p class="panel__meta">Entrada</p>
+        <p class="panel__text">Solicitação de área, regras de processo e sistemas internos com acesso controlado.</p>
+        <p class="panel__meta">Saída</p>
+        <p class="panel__text">Tarefa executada ou protocolo aberto, com registro do passo que exigiu intervenção.</p>
+        <p class="panel__meta">Revisão humana</p>
+        <p class="panel__text">Gestor de área acompanha exceções e valida o fluxo após mudança de regra.</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Financeiro</h3>
+        <p class="panel__meta">Entrada</p>
+        <p class="panel__text">Notas, extratos, lançamentos e política de conciliação da empresa.</p>
+        <p class="panel__meta">Saída</p>
+        <p class="panel__text">Conciliação proposta, divergência sinalizada e rascunho de lançamento para conferência.</p>
+        <p class="panel__meta">Revisão humana</p>
+        <p class="panel__text">Analista confere cada proposta antes de registrar, sem exceção para valor algum.</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Recursos humanos</h3>
+        <p class="panel__meta">Entrada</p>
+        <p class="panel__text">Currículos, descrição de vaga e critérios de triagem definidos pela equipe.</p>
+        <p class="panel__meta">Saída</p>
+        <p class="panel__text">Triagem organizada com justificativa por critério, sem decisão final automatizada.</p>
+        <p class="panel__meta">Revisão humana</p>
+        <p class="panel__text">Recrutador revisa a sugestão e decide quem segue no processo seletivo.</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Marketing e conteúdo</h3>
+        <p class="panel__meta">Entrada</p>
+        <p class="panel__text">Briefing, tom de voz, pauta aprovada e referências de marca.</p>
+        <p class="panel__meta">Saída</p>
+        <p class="panel__text">Rascunho com fontes consultadas e versão pronta para revisão editorial.</p>
+        <p class="panel__meta">Revisão humana</p>
+        <p class="panel__text">Editor confere fatos, tom e alinhamento com a linha da marca antes da publicação.</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Suporte técnico</h3>
+        <p class="panel__meta">Entrada</p>
+        <p class="panel__text">Relato de falha, logs do sistema e histórico de incidentes semelhantes.</p>
+        <p class="panel__meta">Saída</p>
+        <p class="panel__text">Hipótese de causa, passos de diagnóstico e encaminhamento para a fila correta.</p>
+        <p class="panel__meta">Revisão humana</p>
+        <p class="panel__text">Engenheiro valida a hipótese antes de qualquer mudança em ambiente de produção.</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Jurídico e conformidade</h3>
+        <p class="panel__meta">Entrada</p>
+        <p class="panel__text">Documentos, normas internas e perguntas de áreas do negócio.</p>
+        <p class="panel__meta">Saída</p>
+        <p class="panel__text">Resumo com trechos de origem e pontos que exigem interpretação.</p>
+        <p class="panel__meta">Revisão humana</p>
+        <p class="panel__text">Advogado ou responsável de conformidade responde pela orientação final.</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Produto e dados</h3>
+        <p class="panel__meta">Entrada</p>
+        <p class="panel__text">Pergunta de negócio, esquema de dados e definições de métrica acordadas.</p>
+        <p class="panel__meta">Saída</p>
+        <p class="panel__text">Consulta executada, resultado interpretado e limitação declarada.</p>
+        <p class="panel__meta">Revisão humana</p>
+        <p class="panel__text">Analista confere o código da consulta e a leitura antes de compartilhar o achado.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section__title">Antes de colocar em produção</h2>
+    <div class="prose" data-reveal>
+      <p>Para cada funções listadas acima, escreva o que acontece quando o agente erra. Se a resposta for impossível de perceber, o problema não é o modelo e sim a falta de sinal de erro. Se a resposta for um dano irreversível, a arquitetura precisa de aprovação humana antes da ação.</p>
+      <p>Ao final, compare o desenho com a página de avaliação. Um caso de uso sem critério de aceitação é apenas uma demonstração. Um caso com entrada, saída, revisão e critério pode virar serviço.</p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+<div class="wrap footer__grid">
+  <div class="footer-brand">
+    <a class="footer-word" href="../index.html">kodaros</a>
+    <p class="footer-statement">Agentes que fazem trabalho real. Construímos, publicamos e operamos.</p>
+    <a class="btn btn--primary" href="../contato/index.html">Falar com a kodaros</a>
+    <div class="footer-social">
+      <a class="social" href="#" aria-label="Instagram, link oficial a confirmar"><img src="../assets/svg/instagram.svg" alt=""></a>
+      <a class="social" href="#" aria-label="Facebook, link oficial a confirmar"><img src="../assets/svg/facebook.svg" alt=""></a>
+    </div>
+    <p class="footer-note">Links oficiais de redes sociais a confirmar.</p>
+  </div>
+  <nav class="footer-col" aria-label="Navegação do produto"><h2>Produto</h2><a href="../index.html">Landing</a><a href="../skills/index.html">Skills</a><a href="../newsletter/index.html">Newsletter</a><a href="index.html">Agentes</a></nav>
+  <nav class="footer-col" aria-label="Aprendizado"><h2>Aprendizado</h2><a href="conceitos.html">Conceitos</a><a href="termos.html">Termos</a><a href="aplicacoes.html">Aplicações</a><a href="ferramentas.html">Ferramentas</a><a href="guardrails.html">Guardrails</a><a href="avaliacao.html">Avaliação</a></nav>
+  <nav class="footer-col" aria-label="Empresa"><h2>Empresa</h2><a href="../servicos/index.html">Serviços</a><a href="../sobre/index.html">Sobre</a><a href="../contato/index.html">Contato</a></nav>
+  <nav class="footer-col" aria-label="Recursos"><h2>Recursos</h2><a href="../skills/README.md">Catálogo de skills</a><a href="../index.html#newsletter-resumo">Sinal Semanal</a></nav>
+</div>
+<div class="wrap footer-bottom"><p>© 2026 kodaros. Todos os direitos reservados.</p><p class="status"><span class="status-dot"></span> Operando agentes em produção</p><p>Feito pela kodaros</p></div>
+</footer>
+<script src="../script.js" defer></script>
+</body>
+</html>

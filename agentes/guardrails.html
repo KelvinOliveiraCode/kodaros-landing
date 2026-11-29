@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guardrails para agentes | kodaros</title>
+<meta name="description" content="Permissões, allowlist, sandboxes, validação em camadas, aprovação humana, trilha de auditoria e rollback em agentes de software.">
+<meta name="theme-color" content="#15161A">
+<link rel="icon" href="../logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header" id="topo">
+  <div class="wrap header__inner">
+    <a class="brand" href="../index.html"><img src="../logo.png" alt="Kodaros Logo" width="30" height="30"><span class="brand__word">kodaros</span></a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a class="nav__link" href="../newsletter/index.html">Newsletter</a>
+      <a class="nav__link" href="../skills/index.html">Skills</a>
+      <a class="nav__link" href="index.html">Agentes</a>
+      <a class="nav__link" href="../servicos/index.html">Serviços</a>
+      <a class="nav__link" href="../sobre/index.html">Sobre</a>
+    </nav>
+    <a class="btn btn--cta" href="../contato/index.html">Falar com a kodaros</a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu"><span class="menu-toggle__bar"></span><span class="menu-toggle__bar"></span><span class="menu-toggle__bar"></span></button>
+  </div>
+  <nav class="mobile" id="mobile-menu" aria-label="Menu mobile" hidden>
+    <a class="mobile__link" href="../newsletter/index.html">Newsletter</a>
+    <a class="mobile__link" href="../skills/index.html">Skills</a>
+    <a class="mobile__link" href="index.html">Agentes</a>
+    <a class="mobile__link" href="../servicos/index.html">Serviços</a>
+    <a class="mobile__link" href="../sobre/index.html">Sobre</a>
+    <a class="mobile__link" href="../contato/index.html">Contato</a>
+  </nav>
+</header>
+<main id="conteudo" class="page">
+  <section class="page-hero" data-reveal>
+    <p class="page-hero__label">GUARDRAILS</p>
+    <h1 class="page-hero__title">Limites que tornam autonomia possível</h1>
+    <p class="page-hero__lead">Guardrail não é texto bonito no prompt. É combinação de permissão, validação, isolamento e registro que decide o que o agente pode fazer e o que fica para uma pessoa.</p>
+  </section>
+  <nav class="breadcrumb" aria-label="Trilha de navegação" data-reveal><a href="index.html">Agentes</a><span aria-hidden="true">/</span><span>Guardrails</span></nav>
+
+  <section class="section">
+    <h2 class="section__title">O princípio</h2>
+    <div class="prose" data-reveal>
+      <p>Autonomia só é sustentável quando o dano é limitado e reversível. Um agente sem limite não é mais corajoso, é imprevisível. Na prática, isso significa desenhar o sistema para que a pior ação possível ainda seja suportável antes de pedir mais confiança ao modelo.</p>
+      <p>As sete camadas abaixo atuam em momentos diferentes. Algumas agem antes da chamada, outras durante, outras depois. Nenhuma funciona sozinha. Um prompt bem escrito não substitui permissão de banco de dados, e permissão de banco de dados não substitui trilha de auditoria.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section__title">As camadas</h2>
+    <div class="grid grid--2">
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Permissões</h3>
+        <p class="panel__text">Defina a identidade com que o agente opera e a que sistemas ele tem acesso. Use conta própria, com escopo menor que o de uma pessoa, e separe leitura de escrita. A permissão é a primeira fronteira, porque nenhuma instrução no prompt concede acesso que o sistema não deu.</p>
+        <p class="panel__meta">Antes da ação</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Allowlist</h3>
+        <p class="panel__text">Liste explicitamente ferramentas, domínios, tabelas e operações permitidas. O que não está na lista não é executado. Allowlist é mais segura que bloquear uma lista de coisas proibidas, porque o espaço do proibido cresce sem aviso.</p>
+        <p class="panel__meta">Antes da ação</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Sandboxes</h3>
+        <p class="panel__text">Execute código e manipule arquivos em ambiente isolado, sem credenciais de produção. Sandbox reduz o impacto de um erro de interpretação ou de uma instrução maliciosa vinda de documento externo. O resultado do sandbox entra no fluxo como dado, não como confiança.</p>
+        <p class="panel__meta">Durante a ação</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Validação em camadas</h3>
+        <p class="panel__text">Verifique formato, schema, limites de valor e consistência com a origem antes de usar a saída. Cada camada pega um tipo de falha. Validação única no fim do fluxo deixa erros pequenos virarem efeito real.</p>
+        <p class="panel__meta">Durante a ação</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Aprovação humana</h3>
+        <p class="panel__text">Exija confirmação para ação com efeito externo, financeiro ou difícil de desfazer. A tela de aprovação deve mostrar o que será feito, em qual sistema e com quais dados. Aprovar sem contexto é apenas assinar às cegas.</p>
+        <p class="panel__meta">Antes do efeito</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Trilha de auditoria</h3>
+        <p class="panel__text">Registre entrada, decisão, ferramenta chamada, argumentos usados, resultado obtido e quem aprovou. A trilha serve para responder a pergunta que sempre chega depois: por que o sistema fez isso. Sem ela, a explicação depende de memória.</p>
+        <p class="panel__meta">Depois da ação</p>
+      </article>
+      <article class="panel" data-reveal>
+        <h3 class="panel__title">Rollback</h3>
+        <p class="panel__text">Mantenha caminho para desfazer mudança, restaurar estado anterior e cancelar efeito pendente. Rollback precisa ser testado antes de precisar dele. Se a única saída for intervenção manual em produção, o limite não foi bem desenhado.</p>
+        <p class="panel__meta">Depois da ação</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section__title">Como decidir o nível de rigor</h2>
+    <div class="prose" data-reveal>
+      <p>O rigor depende do efeito, não da sofisticação do agente. Ler um documento e responder em rascunho pede menos controle do que alterar um cadastro ou disparar uma cobrança. Classifique as ações do seu agente por irreversibilidade e por exposição a dado sensível. As que ficam no topo recebem aprovação humana e rollback preparado.</p>
+      <p>Documente também o que o agente deve fazer quando não tem certeza. Uma resposta de ambiguidade, bem registrada, evita que o sistema escolha a ação mais confortável. Em operação, recusar com clareza costuma ser melhor do que acertar por acidente.</p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+<div class="wrap footer__grid">
+  <div class="footer-brand">
+    <a class="footer-word" href="../index.html">kodaros</a>
+    <p class="footer-statement">Agentes que fazem trabalho real. Construímos, publicamos e operamos.</p>
+    <a class="btn btn--primary" href="../contato/index.html">Falar com a kodaros</a>
+    <div class="footer-social">
+      <a class="social" href="#" aria-label="Instagram, link oficial a confirmar"><img src="../assets/svg/instagram.svg" alt=""></a>
+      <a class="social" href="#" aria-label="Facebook, link oficial a confirmar"><img src="../assets/svg/facebook.svg" alt=""></a>
+    </div>
+    <p class="footer-note">Links oficiais de redes sociais a confirmar.</p>
+  </div>
+  <nav class="footer-col" aria-label="Navegação do produto"><h2>Produto</h2><a href="../index.html">Landing</a><a href="../skills/index.html">Skills</a><a href="../newsletter/index.html">Newsletter</a><a href="index.html">Agentes</a></nav>
+  <nav class="footer-col" aria-label="Aprendizado"><h2>Aprendizado</h2><a href="conceitos.html">Conceitos</a><a href="termos.html">Termos</a><a href="aplicacoes.html">Aplicações</a><a href="ferramentas.html">Ferramentas</a><a href="guardrails.html">Guardrails</a><a href="avaliacao.html">Avaliação</a></nav>
+  <nav class="footer-col" aria-label="Empresa"><h2>Empresa</h2><a href="../servicos/index.html">Serviços</a><a href="../sobre/index.html">Sobre</a><a href="../contato/index.html">Contato</a></nav>
+  <nav class="footer-col" aria-label="Recursos"><h2>Recursos</h2><a href="../skills/README.md">Catálogo de skills</a><a href="../index.html#newsletter-resumo">Sinal Semanal</a></nav>
+</div>
+<div class="wrap footer-bottom"><p>© 2026 kodaros. Todos os direitos reservados.</p><p class="status"><span class="status-dot"></span> Operando agentes em produção</p><p>Feito pela kodaros</p></div>
+</footer>
+<script src="../script.js" defer></script>
+</body>
+</html>
