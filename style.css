@@ -82,6 +82,10 @@ input:focus-visible,
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   gap: clamp(12px, 2vw, 24px);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 6px 12px;
 }
 
 .brand {
@@ -105,10 +109,8 @@ input:focus-visible,
   align-items: center;
   justify-self: center;
   gap: clamp(4px, 0.8vw, 12px);
-  padding: 4px 8px;
-  border: 1px solid var(--line);
   border-radius: 999px;
-  background: var(--surface);
+  white-space: nowrap;
 }
 
 .nav__link {
@@ -451,8 +453,8 @@ main.page > nav.breadcrumb {
   max-width: 820px;
   margin-top: clamp(32px, 6vw, 64px);
   padding: clamp(20px, 3vw, 28px);
-  border: 1px solid var(--line);
   border-radius: var(--radius);
+  background: transparent;
 }
 
 .edition__label {
