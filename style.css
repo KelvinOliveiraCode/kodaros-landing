@@ -90,6 +90,7 @@ input:focus-visible,
   justify-self: start;
   gap: 12px;
   min-height: 44px;
+  white-space: nowrap;
   font-family: var(--font-mono);
   text-decoration: none;
 }
@@ -103,8 +104,8 @@ input:focus-visible,
   display: flex;
   align-items: center;
   justify-self: center;
-  gap: clamp(8px, 1.2vw, 18px);
-  padding: 4px 10px;
+  gap: clamp(4px, 0.8vw, 12px);
+  padding: 4px 8px;
   border: 1px solid var(--line);
   border-radius: 999px;
   background: var(--surface);
@@ -114,7 +115,9 @@ input:focus-visible,
   display: inline-flex;
   align-items: center;
   min-height: 40px;
-  padding-inline: 8px;
+  padding-inline: 6px;
+  flex: 0 0 auto;
+  white-space: nowrap;
   color: var(--muted);
   font-family: var(--font-mono);
   font-size: 0.8125rem;
