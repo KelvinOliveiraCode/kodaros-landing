@@ -326,7 +326,7 @@ input:focus-visible,
 .sim__row {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(120px, 180px) minmax(0, 1fr) auto;
+  grid-template-columns: 36px minmax(120px, 180px) minmax(0, 1fr) auto;
   align-items: center;
   gap: 12px;
   min-height: 52px;
@@ -344,6 +344,8 @@ input:focus-visible,
 }
 
 .sim__row.is-done { opacity: 0.72; }
+
+.sim__avatar { display: block; width: 36px; height: 36px; border-radius: 8px; object-fit: contain; }
 
 .sim__who, .sim__msg, .sim__status { font-size: 0.875rem; }
 .sim__who { font-family: var(--font-mono); font-weight: 600; letter-spacing: -0.04em; }
@@ -365,10 +367,11 @@ input:focus-visible,
 .sim__row.is-active .sim__progress { transform: scaleX(1); transition: transform 1400ms linear; }
 
 @media (max-width: 640px) {
-  .sim__row { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; }
-  .sim__msg { grid-column: 1 / -1; grid-row: 2; }
-  .sim__who { grid-column: 1; grid-row: 1; }
-  .sim__status { grid-column: 2; grid-row: 1; }
+  .sim__row { grid-template-columns: 36px minmax(0, 1fr) auto; gap: 4px 12px; }
+  .sim__avatar { grid-column: 1; grid-row: 1; }
+  .sim__who { grid-column: 2; grid-row: 1; }
+  .sim__status { grid-column: 3; grid-row: 1; }
+  .sim__msg { grid-column: 2 / -1; grid-row: 2; }
 }
 
 .page { padding-top: clamp(40px, 6vw, 80px); }
