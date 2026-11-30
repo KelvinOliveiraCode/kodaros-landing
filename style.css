@@ -298,6 +298,79 @@ input:focus-visible,
   .section__intro { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
 }
 
+.sim {
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.sim__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.sim__label, .sim__state {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  letter-spacing: -0.03em;
+}
+
+.sim__state { color: var(--muted); }
+
+.sim__rows { display: grid; gap: 10px; }
+
+.sim__row {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(120px, 180px) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 12px 14px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  opacity: 0.42;
+  transition: opacity 200ms ease-out, border-color 200ms ease-out, background-color 200ms ease-out;
+}
+
+.sim__row.is-active {
+  opacity: 1;
+  border-color: var(--line);
+  background: var(--bg);
+}
+
+.sim__row.is-done { opacity: 0.72; }
+
+.sim__who, .sim__msg, .sim__status { font-size: 0.875rem; }
+.sim__who { font-family: var(--font-mono); font-weight: 600; letter-spacing: -0.04em; }
+.sim__msg { color: var(--muted); }
+.sim__status { color: var(--muted); font-family: var(--font-mono); font-size: 0.75rem; }
+.sim__row.is-active .sim__status { color: var(--fg); }
+
+.sim__progress {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 6px;
+  height: 2px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+.sim__row.is-active .sim__progress { transform: scaleX(1); transition: transform 1400ms linear; }
+
+@media (max-width: 640px) {
+  .sim__row { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; }
+  .sim__msg { grid-column: 1 / -1; grid-row: 2; }
+  .sim__who { grid-column: 1; grid-row: 1; }
+  .sim__status { grid-column: 2; grid-row: 1; }
+}
+
 .page { padding-top: clamp(40px, 6vw, 80px); }
 
 main.page > section:not(:has(> .wrap)),

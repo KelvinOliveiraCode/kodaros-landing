@@ -72,6 +72,77 @@ if (revealItems.length && 'IntersectionObserver' in window) {
   revealItems.forEach((item) => item.classList.add('is-visible'));
 }
 
+const sim = document.querySelector('[data-sim]');
+
+if (sim) {
+  const rows = [...sim.querySelectorAll('[data-sim-step]')];
+  const state = sim.querySelector('[data-sim-state]');
+  const restart = document.querySelector('[data-sim-restart]');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let timer = null;
+
+  function resetSim() {
+    clearTimeout(timer);
+    rows.forEach((row) => {
+      row.classList.remove('is-active', 'is-done');
+      row.querySelector('.sim__status').textContent = 'aguardando';
+    });
+  }
+
+  function finishSim() {
+    state.textContent = 'Entrega revisada';
+    if (restart) restart.disabled = false;
+  }
+
+  function runStep(index) {
+    if (index >= rows.length) {
+      finishSim();
+      return;
+    }
+
+    rows.forEach((row) => row.classList.remove('is-active'));
+    const row = rows[index];
+    row.classList.add('is-active');
+    row.querySelector('.sim__status').textContent = 'executando';
+    state.textContent = `Etapa ${index + 1} de ${rows.length}`;
+
+    timer = setTimeout(() => {
+      row.classList.remove('is-active');
+      row.classList.add('is-done');
+      row.querySelector('.sim__status').textContent = 'concluído';
+      runStep(index + 1);
+    }, 1500);
+  }
+
+  function startSim() {
+    resetSim();
+    if (restart) restart.disabled = true;
+    if (reducedMotion) {
+      rows.forEach((row) => {
+        row.classList.add('is-done');
+        row.querySelector('.sim__status').textContent = 'concluído';
+      });
+      finishSim();
+      return;
+    }
+    runStep(0);
+  }
+
+  if (restart) restart.addEventListener('click', startSim);
+
+  if ('IntersectionObserver' in window) {
+    const simObserver = new IntersectionObserver((entries) => {
+      if (entries.some((entry) => entry.isIntersecting)) {
+        startSim();
+        simObserver.disconnect();
+      }
+    }, { threshold: 0.25 });
+    simObserver.observe(sim);
+  } else {
+    startSim();
+  }
+}
+
 const currentPath = window.location.pathname.split('/').filter(Boolean).pop() || 'index.html';
 
 document.querySelectorAll('.nav__link, .mobile__link').forEach((link) => {
